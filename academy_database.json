@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-29T13:22:55.796Z",
+  "lastUpdated": "2026-12-01T14:08:01.839Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -4609,6 +4609,51 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
+    {
+      "id": "mood-1796134079364",
+      "playerId": "p-1794120413885",
+      "playerName": "จูล่ง",
+      "playerNickname": "จูล่ง",
+      "ageGroup": "U-10",
+      "jerseyNumber": 13,
+      "date": "2026-12-30",
+      "time": "21:02",
+      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
+      "score": 4,
+      "emoji": "😊",
+      "moodLabel": "รู้สึกดี / กระตือรือร้น",
+      "notes": "ประเมินตัวเองหลังซ้อม: ได้เรียนรู้",
+      "energyLevel": 4,
+      "stressLevel": 3,
+      "sorenessLevel": 3,
+      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
+      "tags": [
+        "⚽ ซ้อมสนุกมาก"
+      ],
+      "selfEvaluation": {
+        "wellDone": [
+          "ได้เรียนรู้",
+          "ได้ฝึกฝน",
+          "ได้รู้จักเพื่อนๆพี่ๆ"
+        ],
+        "toImprove": [
+          "ไม่เหม่อลอย",
+          "ไม่คุยกันตอนซ้อม",
+          "ไม่แกล้งกันตอนโค้ชพูด"
+        ],
+        "toDevelop": [
+          "ทานอาหารเล็กน้อยก่อนซ้อม",
+          "ไม่กินอาหารเยอะ",
+          "ไม่ลืมของ"
+        ],
+        "messageToCoach": "อยากให้โค้ดมาตรงเวลาที่นัด(17.30) ครับ และไม่เลิกดึก ผมเพลีย"
+      },
+      "recordedBy": "player",
+      "coachReview": {
+        "isReviewed": false,
+        "flaggedForAttention": false
+      }
+    },
     {
       "id": "mood-1795793895463",
       "playerId": "p-1792327778237",

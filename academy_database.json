@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T10:29:56.920Z",
+  "lastUpdated": "2026-12-02T10:30:02.507Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -546,7 +546,8 @@
         "Warmup",
         "Defending Step",
         "เลี้ยงบอล",
-        "SSG 2 Zone"
+        "SSG 2 Zone",
+        "GAME 2v2 3v2 3v3"
       ],
       "pitch": "สนามหญ้าจริง 1",
       "weather": "เย็นสบาย",

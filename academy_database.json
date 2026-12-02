@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T10:36:59.016Z",
+  "lastUpdated": "2026-12-02T10:37:05.479Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -627,7 +627,7 @@
           "technical": 8,
           "tactical": 8,
           "discipline": 9,
-          "coachNotes": "ตั้งใจฝึกซ้อมตามแผน"
+          "coachNotes": "ตั้งใจฝึกซ้อ"
         },
         {
           "playerId": "p-1794120413885",
@@ -1479,7 +1479,7 @@
       "endTime": "19.30",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Defending\nConcept: 1) Defending Step | 2) Shape Defend\nผู้เข้าร่วม: 7/9 คน",
+      "notes": "หัวข้อ: Defending\nConcept: 1) Defending Step | 2) Shape Defend\nผู้เข้าร่วม: 7/9 คน\nผู้ช่วยโค้ช: โค้ชกฤษณะ ธนะโสภณ",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-02"
     },
     {

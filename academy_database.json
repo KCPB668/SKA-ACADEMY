@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T10:58:04.383Z",
+  "lastUpdated": "2026-12-02T10:59:58.821Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -5714,6 +5714,24 @@
   "parentBehaviorCheckins": [],
   "characterMilestones": [],
   "wellnessEntries": [
+    {
+      "id": "well-1796209196932",
+      "playerId": "p-1795687110515",
+      "date": "2026-12-02",
+      "time": "17:59",
+      "sleepHours": 9,
+      "sleepQuality": 4,
+      "fatigueScore": 3,
+      "sorenessScore": 2,
+      "stressScore": 4,
+      "hydrationColorLevel": 2,
+      "sorenessLocations": [
+        "quadriceps"
+      ],
+      "readinessScore": 65,
+      "readinessStatus": "moderate",
+      "createdAt": "2026-12-02T10:59:56.932Z"
+    },
     {
       "id": "well-1795776343308",
       "playerId": "p-1795776281427",

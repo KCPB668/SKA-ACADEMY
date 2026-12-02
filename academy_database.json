@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T10:27:59.683Z",
+  "lastUpdated": "2026-12-02T10:28:04.091Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -538,7 +538,9 @@
       "time": "16:30 - 19:00",
       "ageGroup": "ทุกรุ่นอายุ",
       "theme": "Defending",
-      "concepts": [],
+      "concepts": [
+        "Defending"
+      ],
       "drills": [
         "Academy Mass Dynamic Warm-up & Agility Ladder (20 นาที)",
         "Station Circuit: 1. SAQ Circuit / 2. Juggling & First Touch / 3. Passing Gate (45 นาที)",
@@ -1475,7 +1477,7 @@
       "endTime": "19:00",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Defending\nผู้เข้าร่วม: 9/9 คน",
+      "notes": "หัวข้อ: Defending\nConcept: 1) Defending\nผู้เข้าร่วม: 9/9 คน\nผู้ช่วยโค้ช: โค้ชกฤษณะ ธนะโสภณ",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-02"
     },
     {

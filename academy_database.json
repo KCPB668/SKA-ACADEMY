@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T07:57:03.522Z",
+  "lastUpdated": "2026-12-04T07:57:07.807Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -1116,21 +1116,7 @@
       "paymentMethod": "-"
     }
   ],
-  "transactions": [
-    {
-      "id": "tx-07",
-      "date": "2026-09-08",
-      "time": "13:45",
-      "type": "expense",
-      "category": "ค่าสมัครแข่งขัน",
-      "amount": 3000,
-      "title": "ค่าธรรมเนียมสมัครการแข่งขันชลบุรี จูเนียร์ แชมเปียนชิพ 2026 (รุ่น U-12)",
-      "description": "ค่าธรรมเนียมสมัครการแข่งขันชลบุรี จูเนียร์ แชมเปียนชิพ 2026 (รุ่น U-12)",
-      "note": "ทีม U-12 เข้าร่วมแข่งขัน 20 ก.ย.",
-      "receiptRef": "CB-JUN-2026",
-      "recordedBy": "โค้ชพงษ์ศักดิ์ มูลสาร"
-    }
-  ],
+  "transactions": [],
   "sponsors": [],
   "equipment": [
     {

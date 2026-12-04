@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T07:56:45.916Z",
+  "lastUpdated": "2026-12-04T07:56:50.563Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -1117,19 +1117,6 @@
     }
   ],
   "transactions": [
-    {
-      "id": "tx-04",
-      "date": "2026-09-04",
-      "time": "16:30",
-      "type": "expense",
-      "category": "บำรุงสนาม",
-      "amount": 4500,
-      "title": "ค่าตัดหญ้า โรยปุ๋ยบำรุง และตีเส้นสนามหญ้าจริง 1 ประจำสัปดาห์",
-      "description": "ค่าตัดหญ้า โรยปุ๋ยบำรุง และตีเส้นสนามหญ้าจริง 1 ประจำสัปดาห์",
-      "note": "ช่างวิรัช ดูแลสนาม",
-      "receiptRef": "VR-202609-04",
-      "recordedBy": "ผู้จัดการฝ่ายการเงิน SKA FC"
-    },
     {
       "id": "tx-05",
       "date": "2026-09-05",

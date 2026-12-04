@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T10:36:36.339Z",
+  "lastUpdated": "2026-12-04T12:31:20.688Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -6003,6 +6003,18 @@
     }
   ],
   "srpeEntries": [
+    {
+      "id": "srpe-1796387478207",
+      "playerId": "p-1795776281427",
+      "date": "2026-12-04",
+      "trainingSessionTitle": "Interception",
+      "sessionDurationMinutes": 90,
+      "rpeScore": 9,
+      "trainingLoad": 810,
+      "effortLevelLabel": "หนักอย่างยิ่ง (Extremely Hard)",
+      "feedbackComments": "เคลื่อนที่เยอะ ตอน Small size game 3zone",
+      "createdAt": "2026-12-04T12:31:18.207Z"
+    },
     {
       "id": "srpe-1796302094784",
       "playerId": "p-1792327778237",

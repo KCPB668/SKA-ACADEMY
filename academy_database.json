@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T08:00:11.763Z",
+  "lastUpdated": "2026-12-04T08:00:16.286Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -3100,7 +3100,8 @@
             {
               "id": "chk-4-2",
               "task": "บันทึกคลิป First Touch Tips โดยโค้ช A-License",
-              "isDone": false
+              "isDone": true,
+              "completedAt": "4 ธ.ค. 2569"
             }
           ],
           "actionUpdates": [

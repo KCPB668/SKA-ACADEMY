@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T07:57:50.981Z",
+  "lastUpdated": "2026-12-04T07:58:57.104Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -1060,7 +1060,116 @@
       ]
     }
   ],
-  "monthlyFees": [],
+  "monthlyFees": [
+    {
+      "id": "fee-202612-p-1796207217895-5426",
+      "playerId": "p-1796207217895",
+      "monthYear": "2026-12",
+      "month": "2026-12",
+      "amount": 1000,
+      "specialCondition": "อัตรามาตรใหม่",
+      "isCustomAmount": true,
+      "status": "รอชำระ",
+      "paymentMethod": "-",
+      "note": "เงื่อนไขพิเศษ: อัตรามาตรใหม่"
+    },
+    {
+      "id": "fee-202612-p-1796207191046-5426",
+      "playerId": "p-1796207191046",
+      "monthYear": "2026-12",
+      "month": "2026-12",
+      "amount": 1000,
+      "specialCondition": "อัตรามาตรใหม่",
+      "isCustomAmount": true,
+      "status": "รอชำระ",
+      "paymentMethod": "-",
+      "note": "เงื่อนไขพิเศษ: อัตรามาตรใหม่"
+    },
+    {
+      "id": "fee-202612-p-1796207153465-5426",
+      "playerId": "p-1796207153465",
+      "monthYear": "2026-12",
+      "month": "2026-12",
+      "amount": 1000,
+      "specialCondition": "อัตรามาตรใหม่",
+      "isCustomAmount": true,
+      "status": "รอชำระ",
+      "paymentMethod": "-",
+      "note": "เงื่อนไขพิเศษ: อัตรามาตรใหม่"
+    },
+    {
+      "id": "fee-202612-p-1796207120183-5426",
+      "playerId": "p-1796207120183",
+      "monthYear": "2026-12",
+      "month": "2026-12",
+      "amount": 1000,
+      "specialCondition": "อัตรามาตรใหม่",
+      "isCustomAmount": true,
+      "status": "รอชำระ",
+      "paymentMethod": "-",
+      "note": "เงื่อนไขพิเศษ: อัตรามาตรใหม่"
+    },
+    {
+      "id": "fee-202612-p-1795776281427-5426",
+      "playerId": "p-1795776281427",
+      "monthYear": "2026-12",
+      "month": "2026-12",
+      "amount": 600,
+      "specialCondition": "อัตรามาตรฐาน",
+      "isCustomAmount": true,
+      "status": "รอชำระ",
+      "paymentMethod": "-",
+      "note": "เงื่อนไขพิเศษ: อัตรามาตรฐาน"
+    },
+    {
+      "id": "fee-202612-p-1795687110515-5426",
+      "playerId": "p-1795687110515",
+      "monthYear": "2026-12",
+      "month": "2026-12",
+      "amount": 600,
+      "specialCondition": "อัตรามาตรฐาน",
+      "isCustomAmount": true,
+      "status": "รอชำระ",
+      "paymentMethod": "-",
+      "note": "เงื่อนไขพิเศษ: อัตรามาตรฐาน"
+    },
+    {
+      "id": "fee-202612-p-1792327778237-5426",
+      "playerId": "p-1792327778237",
+      "monthYear": "2026-12",
+      "month": "2026-12",
+      "amount": 600,
+      "specialCondition": "อัตรามาตรฐาน",
+      "isCustomAmount": true,
+      "status": "รอชำระ",
+      "paymentMethod": "-",
+      "note": "เงื่อนไขพิเศษ: อัตรามาตรฐาน"
+    },
+    {
+      "id": "fee-202612-p-1792327729656-5426",
+      "playerId": "p-1792327729656",
+      "monthYear": "2026-12",
+      "month": "2026-12",
+      "amount": 600,
+      "specialCondition": "อัตรามาตรฐาน",
+      "isCustomAmount": true,
+      "status": "รอชำระ",
+      "paymentMethod": "-",
+      "note": "เงื่อนไขพิเศษ: อัตรามาตรฐาน"
+    },
+    {
+      "id": "fee-202612-p-1794120413885-5426",
+      "playerId": "p-1794120413885",
+      "monthYear": "2026-12",
+      "month": "2026-12",
+      "amount": 600,
+      "specialCondition": "อัตรามาตรฐาน",
+      "isCustomAmount": true,
+      "status": "รอชำระ",
+      "paymentMethod": "-",
+      "note": "เงื่อนไขพิเศษ: อัตรามาตรฐาน"
+    }
+  ],
   "transactions": [],
   "sponsors": [],
   "equipment": [

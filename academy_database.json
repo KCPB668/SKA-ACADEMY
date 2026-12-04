@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-03T12:48:15.520Z",
+  "lastUpdated": "2026-12-04T07:56:37.502Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -1117,21 +1117,6 @@
     }
   ],
   "transactions": [
-    {
-      "id": "tx-01",
-      "date": "2026-09-01",
-      "time": "09:42",
-      "type": "income",
-      "category": "สปอนเซอร์",
-      "amount": 35000,
-      "title": "งวดเงินสนับสนุนไตรมาส 3 - SKA Logistics Group",
-      "description": "เงินสนับสนุนไตรมาส 3 - SKA Logistics Co., Ltd.",
-      "note": "เข้าบัญชีหลักสโมสร อ้างอิงสัญญาเลขที่ SKA-SP2026/01",
-      "receiptRef": "RC-202609-001",
-      "recordedBy": "ฝ่ายการเงินสโมสร",
-      "attachmentUrl": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"540\" viewBox=\"0 0 400 540\" fill=\"%23ffffff\"><rect width=\"400\" height=\"540\" fill=\"%23faf8f2\" rx=\"16\"/><rect x=\"20\" y=\"20\" width=\"360\" height=\"500\" fill=\"%23ffffff\" stroke=\"%23dbcfb1\" stroke-width=\"2\" rx=\"12\"/><circle cx=\"200\" cy=\"65\" r=\"24\" fill=\"%2310b981\"/><path d=\"M192 65l6 6 12-12\" stroke=\"%23ffffff\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"200\" y=\"115\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"%232D322B\" text-anchor=\"middle\">สลิปโอนเงินเข้าสโมสร</text><text x=\"200\" y=\"135\" font-family=\"sans-serif\" font-size=\"12\" fill=\"%235D6456\" text-anchor=\"middle\">01 ก.ย. 2569 • 09:42 น.</text><line x1=\"40\" y1=\"155\" x2=\"360\" y2=\"155\" stroke=\"%23e5e7eb\" stroke-dasharray=\"4\"/><text x=\"50\" y=\"185\" font-family=\"sans-serif\" font-size=\"12\" fill=\"%236b7280\">ผู้โอน:</text><text x=\"50\" y=\"205\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"%23111827\">SKA Logistics Co., Ltd.</text><text x=\"50\" y=\"240\" font-family=\"sans-serif\" font-size=\"12\" fill=\"%236b7280\">ผู้รับโอน:</text><text x=\"50\" y=\"260\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"%23111827\">SKA PHANAT NIKHOM FC</text><line x1=\"40\" y1=\"290\" x2=\"360\" y2=\"290\" stroke=\"%23e5e7eb\"/><text x=\"50\" y=\"325\" font-family=\"sans-serif\" font-size=\"13\" fill=\"%236b7280\">จำนวนเงิน</text><text x=\"350\" y=\"325\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" fill=\"%23059669\" text-anchor=\"end\">฿35,000.00</text><line x1=\"40\" y1=\"355\" x2=\"360\" y2=\"355\" stroke=\"%23e5e7eb\" stroke-dasharray=\"4\"/><text x=\"50\" y=\"390\" font-family=\"sans-serif\" font-size=\"11\" fill=\"%239ca3af\">เลขอ้างอิง: RC-202609-001</text><text x=\"50\" y=\"415\" font-family=\"sans-serif\" font-size=\"11\" fill=\"%239ca3af\">หมวดหมู่: สปอนเซอร์และพันธมิตร</text><rect x=\"140\" y=\"445\" width=\"120\" height=\"40\" fill=\"%23f3f4f6\" rx=\"6\"/><text x=\"200\" y=\"470\" font-family=\"sans-serif\" font-size=\"11\" fill=\"%236b7280\" text-anchor=\"middle\">VERIFIED SLIP</text></svg>",
-      "attachmentName": "slip_sponsor_q3_ska.png"
-    },
     {
       "id": "tx-02",
       "date": "2026-09-05",

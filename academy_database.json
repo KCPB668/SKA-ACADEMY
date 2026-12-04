@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T12:31:20.688Z",
+  "lastUpdated": "2026-12-04T12:32:28.759Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -6003,6 +6003,18 @@
     }
   ],
   "srpeEntries": [
+    {
+      "id": "srpe-1796387547723",
+      "playerId": "p-1795687110515",
+      "date": "2026-12-04",
+      "trainingSessionTitle": "Interception",
+      "sessionDurationMinutes": 90,
+      "rpeScore": 7,
+      "trainingLoad": 630,
+      "effortLevelLabel": "หนัก (Very Hard)",
+      "feedbackComments": "เทคนิค 4ประตู Rondo 4v1 ต้องรีบวิ่งไปดักทางบอล",
+      "createdAt": "2026-12-04T12:32:27.723Z"
+    },
     {
       "id": "srpe-1796387478207",
       "playerId": "p-1795776281427",

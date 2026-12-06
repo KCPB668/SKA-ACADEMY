@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T13:51:38.636Z",
+  "lastUpdated": "2026-12-06T13:51:43.939Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -1073,7 +1073,7 @@
       "paymentMethod": "โอนเงิน (PromptPay)",
       "note": "เงื่อนไขพิเศษ: อัตรามาตรใหม่",
       "paymentDate": "2026-12-06",
-      "receiptNumber": "RCP-202612-932"
+      "receiptNumber": "RCP-202612-307"
     },
     {
       "id": "fee-202612-p-1796207191046-5426",
@@ -1181,6 +1181,16 @@
     }
   ],
   "transactions": [
+    {
+      "id": "tx-fee-fee-202612-p-1796207217895-5426",
+      "date": "2026-12-06",
+      "type": "income",
+      "category": "ค่าบำรุงสมาชิก",
+      "amount": 1000,
+      "title": "รับค่าบำรุงเดือน 2026-12 จาก พี (ใบเสร็จ RCP-202612-307)",
+      "description": "รับค่าบำรุงเดือน 2026-12 จาก พี (ใบเสร็จ RCP-202612-307)",
+      "recordedBy": "ระบบอัตโนมัติ (ค่าบำรุง)"
+    },
     {
       "id": "tx-fee-fee-202612-p-1796207217895-5426",
       "date": "2026-12-06",

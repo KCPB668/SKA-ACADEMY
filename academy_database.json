@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T12:07:14.289Z",
+  "lastUpdated": "2026-12-06T12:07:26.747Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -4432,7 +4432,7 @@
         },
         "weekly-registration": {
           "canView": true,
-          "canWrite": false
+          "canWrite": true
         },
         "daily-training": {
           "canView": false,

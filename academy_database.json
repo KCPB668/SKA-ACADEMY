@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T13:59:59.628Z",
+  "lastUpdated": "2026-12-06T14:00:11.868Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -3707,9 +3707,10 @@
         "title": "⚽ ข้อปฏิบัติในการฝึกซ้อมประจำวัน",
         "content": "1. สวมเสื้อซ้อมและสนับแข้งให้เรียบร้อยทุกครั้ง\n2. เตรียมกระบอกน้ำส่วนตัวมาด้วยตนเอง\n3. หากติดธุระหรือลาป่วย กรุณาลงชื่อแจ้งในช่องหมายเหตุล่วงหน้า",
         "datePosted": "2026-10-17",
-        "postedBy": "ฝ่ายพัฒนาเทคนิคสโมสร",
+        "postedBy": "COACH KANCHAI KCPB",
         "isPinned": false,
-        "type": "rules"
+        "type": "rules",
+        "lastEditedAt": "2026-12-06T14:00:09.118Z"
       }
     ],
     "days": [
@@ -3948,7 +3949,7 @@
         "transportType": "ผู้ปกครองมาส่ง"
       }
     ],
-    "lastUpdated": "2026-12-06T13:59:58.519Z"
+    "lastUpdated": "2026-12-06T14:00:09.118Z"
   },
   "userAccounts": [
     {

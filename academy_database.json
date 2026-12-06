@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T11:59:54.682Z",
+  "lastUpdated": "2026-12-06T12:00:14.669Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -3671,12 +3671,10 @@
         "jerseyNumber": 10,
         "ageGroup": "U-10",
         "daysAttending": [
-          "wednesday",
           "thursday",
-          "friday",
-          "tuesday"
+          "friday"
         ],
-        "registeredAt": "2026-11-29T12:45:58.976Z",
+        "registeredAt": "2026-12-06T12:00:12.938Z",
         "reasonOrNote": "โค้ชมารับส่งที่สนาม",
         "transportType": "รถรับส่งสโมสร"
       },
@@ -3696,7 +3694,7 @@
         "transportType": "ผู้ปกครองมาส่ง"
       }
     ],
-    "lastUpdated": "2026-12-06T11:55:44.049Z"
+    "lastUpdated": "2026-12-06T12:00:14.669Z"
   },
   "userAccounts": [
     {

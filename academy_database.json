@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T13:42:26.883Z",
+  "lastUpdated": "2026-12-06T13:49:20.399Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -5634,19 +5634,6 @@
   ],
   "clubNotes": [],
   "privateTasks": [
-    {
-      "id": "pt-1792851198287",
-      "ownerAccountId": "user-admin-1",
-      "ownerDisplayName": "ผู้บริหาร / ผู้ดูแลระบบสโมสร (Admin)",
-      "task": "ลงทเบียนคัดตัวผู้เล่น ดรูฟ U-10 อัสสัมชัญ ธนบุรี",
-      "description": "ลงทเบียนคัดตัวผู้เล่น ดรูฟ อัสสัมชัญ ธนบุรี\nขอเอกสารข้อมูลจากแม่",
-      "dueDate": "2026-10-25",
-      "priority": "High",
-      "category": "ลงทะเบียนคัดตัวผู้เล่น",
-      "completed": false,
-      "createdAt": "2026-10-24T14:13:18.287Z",
-      "updatedAt": "2026-10-24T14:13:38.569Z"
-    },
     {
       "id": "pt-1792850968018",
       "ownerAccountId": "user-admin-1",

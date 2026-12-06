@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T11:55:58.656Z",
+  "lastUpdated": "2026-12-06T11:57:57.904Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -4128,6 +4128,23 @@
           "canWrite": false
         }
       }
+    },
+    {
+      "id": "user-1796558276600-earo",
+      "username": "พี",
+      "password": "พีครับ",
+      "role": "player",
+      "displayName": "พี U-14",
+      "linkedPlayerId": "p-1796207217895",
+      "linkedPlayerIds": [
+        "p-1796207217895"
+      ],
+      "phone": "",
+      "email": "",
+      "notes": "",
+      "isActive": true,
+      "createdAt": "2026-12-06T11:57:56.600Z",
+      "useCustomPermissions": false
     }
   ],
   "rolePermissions": {

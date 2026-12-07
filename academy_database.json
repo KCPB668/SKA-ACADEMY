@@ -1,8 +1,26 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-07T05:52:37.106Z",
+  "lastUpdated": "2026-12-07T10:48:18.254Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
+    {
+      "name": "ไตตั้น",
+      "nickname": "ไตตั้น",
+      "ageGroup": "U-14",
+      "position": "MF (กองกลาง)",
+      "jerseyNumber": 28,
+      "preferredFoot": "Right (ขวา)",
+      "birthDate": "2014-05-10",
+      "height": 145,
+      "weight": 38,
+      "school": "รร.พนัสพิทยาคาร",
+      "parentName": "",
+      "parentPhone": "",
+      "parentLineId": "",
+      "status": "Active",
+      "joinedDate": "2026-12-07",
+      "id": "p-1796640496776"
+    },
     {
       "name": "พี",
       "nickname": "พี",
@@ -527,6 +545,46 @@
       ],
       "longTermAmbition": "มุ่งมั่นพัฒนาทักษะสู่ระดับอาชีพ",
       "lastAssessedDate": "2026-12-02",
+      "evaluatorCoach": "โค้ชชัยวัฒน์",
+      "coachSummaryNotes": "นักเตะใหม่ สมรรถภาพร่างกายและทัศนคติดีมาก"
+    },
+    "p-1796640496776": {
+      "playerId": "p-1796640496776",
+      "technical": {
+        "firstTouch": 7.5,
+        "passing": 7.5,
+        "dribbling": 7,
+        "finishing": 7,
+        "tackling1v1": 7
+      },
+      "tactical": {
+        "gameIQ": 7.5,
+        "positioning": 7.5,
+        "transitionSpeed": 7.5,
+        "decisionMaking": 7
+      },
+      "physical": {
+        "speed": 7.5,
+        "agility": 7.5,
+        "stamina": 7.5,
+        "strength": 7
+      },
+      "psychological": {
+        "workRate": 8,
+        "leadership": 7.5,
+        "coachability": 8.5,
+        "resilience": 8
+      },
+      "shortTermGoals": [
+        {
+          "id": "g-1796640496780",
+          "title": "ปรับตัวเข้ากับระบบการเล่นของรุ่นอายุ",
+          "status": "In Progress",
+          "targetDate": "2026-10-31"
+        }
+      ],
+      "longTermAmbition": "มุ่งมั่นพัฒนาทักษะสู่ระดับอาชีพ",
+      "lastAssessedDate": "2026-12-07",
       "evaluatorCoach": "โค้ชชัยวัฒน์",
       "coachSummaryNotes": "นักเตะใหม่ สมรรถภาพร่างกายและทัศนคติดีมาก"
     }
@@ -1061,6 +1119,15 @@
     }
   ],
   "monthlyFees": [
+    {
+      "id": "fee-1796640496780",
+      "playerId": "p-1796640496776",
+      "monthYear": "2026-09",
+      "month": "2026-09",
+      "amount": 1500,
+      "status": "รอชำระ",
+      "paymentMethod": "-"
+    },
     {
       "id": "fee-202612-p-1796207217895-5426",
       "playerId": "p-1796207217895",

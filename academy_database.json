@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-07T14:28:23.769Z",
+  "lastUpdated": "2026-12-07T14:50:04.908Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -6107,6 +6107,53 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
+    {
+      "id": "mood-1796655002577",
+      "playerId": "p-1796207191046",
+      "playerName": "ออกัส",
+      "playerNickname": "ออกัส",
+      "ageGroup": "U-14",
+      "jerseyNumber": 5,
+      "date": "2026-12-07",
+      "time": "21:46",
+      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
+      "score": 2,
+      "emoji": "😕",
+      "moodLabel": "ไม่ค่อยดี / เหนื่อยล้า",
+      "notes": "ประเมินตัวเองหลังซ้อม: เปิดบอล",
+      "energyLevel": 2,
+      "stressLevel": 1,
+      "sorenessLevel": 4,
+      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
+      "tags": [
+        "🦵 ล้ากล้ามเนื้อขา",
+        "🧠 เข้าใจแท็กติกทีม",
+        "🚀 มั่นใจในการเล่น",
+        "🤝 เข้าขากับเพื่อนร่วมทีม"
+      ],
+      "selfEvaluation": {
+        "wellDone": [
+          "เปิดบอล",
+          "ดวล1-1",
+          "คุมเกม"
+        ],
+        "toImprove": [
+          "พลังงาน",
+          "ยิง",
+          "จ่ายบอล"
+        ],
+        "toDevelop": [
+          "พลังงาน",
+          "ความฟิต",
+          "บอลแทงช่อง"
+        ]
+      },
+      "recordedBy": "player",
+      "coachReview": {
+        "isReviewed": false,
+        "flaggedForAttention": true
+      }
+    },
     {
       "id": "mood-1796653699758",
       "playerId": "p-1792327729656",

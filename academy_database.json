@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-07T14:01:55.362Z",
+  "lastUpdated": "2026-12-07T14:28:23.769Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -6107,6 +6107,48 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
+    {
+      "id": "mood-1796653699758",
+      "playerId": "p-1792327729656",
+      "playerName": "ณิชพน ปิยัง",
+      "playerNickname": "นท",
+      "ageGroup": "U-14",
+      "jerseyNumber": 7,
+      "date": "2026-12-07",
+      "time": "21:23",
+      "trainingTheme": "หัวข้อการฝึกซ้อมวันนี้: Recovery - ฟื้นฟูร่างกาย / Defending - First Defend",
+      "score": 3,
+      "emoji": "😐",
+      "moodLabel": "ปานกลาง / ทรงตัว",
+      "notes": "ทำได้ดี: ส่งบอล | ปรับปรุง: ยิงประตู | พัฒนา: ยิงประตู",
+      "energyLevel": 3,
+      "stressLevel": 2,
+      "sorenessLevel": 2,
+      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
+      "tags": [],
+      "selfEvaluation": {
+        "wellDone": [
+          "ส่งบอล",
+          "หาช่อง",
+          "ช่วยเพื่อน"
+        ],
+        "toImprove": [
+          "ยิงประตู",
+          "จังหวะสุดท้าย",
+          "ความฟิต"
+        ],
+        "toDevelop": [
+          "ยิงประตู",
+          "ตัดสินใจ",
+          "จังหวะสุดท้าย"
+        ]
+      },
+      "recordedBy": "player",
+      "coachReview": {
+        "isReviewed": false,
+        "flaggedForAttention": false
+      }
+    },
     {
       "id": "mood-1796652113088",
       "playerId": "p-1796207217895",

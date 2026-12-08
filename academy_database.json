@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T10:19:07.493Z",
+  "lastUpdated": "2026-12-08T10:19:13.785Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -601,7 +601,8 @@
         "สื่อสาร สั่งการ"
       ],
       "drills": [
-        "วอร์มอัพ"
+        "วอร์มอัพ",
+        "ลิงชิงบอล First Defend 4v1"
       ],
       "pitch": "สนามหญ้าจริง 1",
       "weather": "เย็นสบาย",

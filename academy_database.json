@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T14:04:17.999Z",
+  "lastUpdated": "2026-12-08T14:04:24.582Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -6470,31 +6470,6 @@
   "playerDailyMoodLogs": [
     {
       "id": "mood-1796738656304",
-      "playerId": "p-1795687110515",
-      "playerName": "นิ๊ก",
-      "playerNickname": "นิ๊ก",
-      "ageGroup": "U-12",
-      "jerseyNumber": 1,
-      "date": "2026-12-08",
-      "time": "20:57",
-      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
-      "score": 4,
-      "emoji": "😊",
-      "moodLabel": "รู้สึกดี / กระตือรือร้น",
-      "notes": "",
-      "energyLevel": 4,
-      "stressLevel": 2,
-      "sorenessLevel": 1,
-      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
-      "tags": [],
-      "recordedBy": "player",
-      "coachReview": {
-        "isReviewed": false,
-        "flaggedForAttention": false
-      }
-    },
-    {
-      "id": "mood-1796738644857",
       "playerId": "p-1795687110515",
       "playerName": "นิ๊ก",
       "playerNickname": "นิ๊ก",

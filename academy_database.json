@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T10:18:10.945Z",
+  "lastUpdated": "2026-12-08T10:18:16.379Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -600,7 +600,9 @@
         "คนที่อยู่ใกล้บอลวิ่งเข้าหาบอลเพื่อ Delay",
         "สื่อสาร สั่งการ"
       ],
-      "drills": [],
+      "drills": [
+        "วอร์มอัพ"
+      ],
       "pitch": "สนามหญ้าจริง 1",
       "weather": "เย็นสบาย",
       "intensity": "High",
@@ -1836,7 +1838,7 @@
       "endTime": "19.30 น.",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Defending - First Defend\nConcept: 1) คนที่อยู่ใกล้บอลวิ่งเข้าหาบอลเพื่อ Delay | 2) สื่อสาร สั่งการ\nผู้เข้าร่วม: 10/10 คน\nผู้ช่วยโค้ช: โค้ชกฤษณะ ธนะโสภณ",
+      "notes": "หัวข้อ: Defending - First Defend\nConcept: 1) คนที่อยู่ใกล้บอลวิ่งเข้าหาบอลเพื่อ Delay | 2) สื่อสาร สั่งการ\nผู้เข้าร่วม: 10/10 คน",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-08"
     },
     {

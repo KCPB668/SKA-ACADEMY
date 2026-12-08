@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T14:03:48.569Z",
+  "lastUpdated": "2026-12-08T14:04:02.047Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -6468,31 +6468,6 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
-    {
-      "id": "mood-1796738627457",
-      "playerId": "p-1796640496776",
-      "playerName": "ไตตั้น",
-      "playerNickname": "ไตตั้น",
-      "ageGroup": "U-14",
-      "jerseyNumber": 28,
-      "date": "2026-12-08",
-      "time": "20:59",
-      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
-      "score": 4,
-      "emoji": "😊",
-      "moodLabel": "รู้สึกดี / กระตือรือร้น",
-      "notes": "",
-      "energyLevel": 4,
-      "stressLevel": 2,
-      "sorenessLevel": 3,
-      "sleepQuality": "ปกติ",
-      "tags": [],
-      "recordedBy": "player",
-      "coachReview": {
-        "isReviewed": false,
-        "flaggedForAttention": false
-      }
-    },
     {
       "id": "mood-1796738605851",
       "playerId": "p-1796640496776",

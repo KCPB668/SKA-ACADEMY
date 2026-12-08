@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T10:12:55.991Z",
+  "lastUpdated": "2026-12-08T10:13:01.596Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -597,7 +597,6 @@
       "ageGroup": "U-12",
       "theme": "Defending - First Defend",
       "concepts": [
-        "รักษาระยะห่างระหว่างแนวรับ-กลาง (Compactness) ปิดช่องว่างตรงกลาง",
         "สื่อสารสั่งการและซ้อนตำแหน่งเมื่อเพื่อนเข้าสกัด (Press & Cover)"
       ],
       "drills": [
@@ -1721,7 +1720,7 @@
       "endTime": "19.30 น.",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Defending - First Defend\nConcept: 1) รักษาระยะห่างระหว่างแนวรับ-กลาง (Compactness) ปิดช่องว่างตรงกลาง | 2) สื่อสารสั่งการและซ้อนตำแหน่งเมื่อเพื่อนเข้าสกัด (Press & Cover)\nผู้เข้าร่วม: 1/1 คน",
+      "notes": "หัวข้อ: Defending - First Defend\nConcept: 1) สื่อสารสั่งการและซ้อนตำแหน่งเมื่อเพื่อนเข้าสกัด (Press & Cover)\nผู้เข้าร่วม: 1/1 คน",
       "linkedTrainingLogId": "tr-U-12-2026-12-08"
     },
     {

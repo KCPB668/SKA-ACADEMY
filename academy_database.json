@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T10:51:31.078Z",
+  "lastUpdated": "2026-12-08T10:53:06.019Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -6418,7 +6418,10 @@
       },
       "recordedBy": "player",
       "coachReview": {
-        "isReviewed": false,
+        "isReviewed": true,
+        "reviewedBy": "ผู้บริหาร / ผู้ดูแลระบบสโมสร (Admin)",
+        "reviewedAt": "2026-12-08 10:53",
+        "coachFeedback": "",
         "flaggedForAttention": true
       }
     },

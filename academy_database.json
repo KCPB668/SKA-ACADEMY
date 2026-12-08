@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T10:14:09.270Z",
+  "lastUpdated": "2026-12-08T10:14:14.212Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -597,7 +597,7 @@
       "ageGroup": "U-12",
       "theme": "Defending - First Defend",
       "concepts": [
-        "คนที่อยู่"
+        "คนที่อยู่ใกล้บอลที่สุด"
       ],
       "drills": [
         "Warm-up & SAQ: บันไดลิง สปีดระยะสั้น และปฏิกิริยาตอบสนอง (15 นาที)",
@@ -1720,7 +1720,7 @@
       "endTime": "19.30 น.",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Defending - First Defend\nConcept: 1) คนที่อยู่\nผู้เข้าร่วม: 1/1 คน",
+      "notes": "หัวข้อ: Defending - First Defend\nConcept: 1) คนที่อยู่ใกล้บอลที่สุด\nผู้เข้าร่วม: 1/1 คน",
       "linkedTrainingLogId": "tr-U-12-2026-12-08"
     },
     {

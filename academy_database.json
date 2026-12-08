@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T10:15:27.918Z",
+  "lastUpdated": "2026-12-08T10:15:34.150Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -593,7 +593,7 @@
     {
       "id": "tr-ทุกรุ่นอายุ-2026-12-08",
       "date": "2026-12-08",
-      "time": "",
+      "time": "17.45 ",
       "ageGroup": "ทุกรุ่นอายุ",
       "theme": "Defending - First Defend",
       "concepts": [
@@ -1838,7 +1838,7 @@
         "U-18"
       ],
       "startDate": "2026-12-08",
-      "startTime": "16:30",
+      "startTime": "17.45",
       "endTime": "18:30",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",

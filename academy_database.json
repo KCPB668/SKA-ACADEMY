@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T10:54:38.271Z",
+  "lastUpdated": "2026-12-08T12:44:07.107Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -623,7 +623,7 @@
           "technical": 8,
           "tactical": 8,
           "discipline": 9,
-          "coachNotes": ""
+          "coachNotes": "ลงชื่อจากตารางประจำสัปดาห์"
         },
         {
           "playerId": "p-1796207217895",
@@ -632,7 +632,7 @@
           "technical": 8,
           "tactical": 8,
           "discipline": 9,
-          "coachNotes": ""
+          "coachNotes": "ลงชื่อจากตารางประจำสัปดาห์"
         },
         {
           "playerId": "p-1796207191046",
@@ -641,7 +641,7 @@
           "technical": 8,
           "tactical": 8,
           "discipline": 9,
-          "coachNotes": ""
+          "coachNotes": "โน้ตผู้เล่น: วันพุธเรียนคาบ9"
         },
         {
           "playerId": "p-1796207153465",
@@ -650,7 +650,7 @@
           "technical": 8,
           "tactical": 8,
           "discipline": 9,
-          "coachNotes": ""
+          "coachNotes": "ลงชื่อจากตารางประจำสัปดาห์"
         },
         {
           "playerId": "p-1796207120183",
@@ -659,16 +659,16 @@
           "technical": 8,
           "tactical": 8,
           "discipline": 9,
-          "coachNotes": ""
+          "coachNotes": "ลงชื่อจากตารางประจำสัปดาห์"
         },
         {
           "playerId": "p-1795776281427",
-          "attendance": "ลาซ้อม",
+          "attendance": "มาซ้อม",
           "effort": 8,
           "technical": 8,
           "tactical": 8,
           "discipline": 9,
-          "coachNotes": "ลาเพราะไปเที่ยวแม่ฮ่องสอน"
+          "coachNotes": "ลาเพราะไปเที่ยวแม่ฮ่องสอน (โน้ตผู้เล่น: โค้ชลงชื่อซ้อม)"
         },
         {
           "playerId": "p-1795687110515",
@@ -699,7 +699,7 @@
         },
         {
           "playerId": "p-1794120413885",
-          "attendance": "มาสาย",
+          "attendance": "มาซ้อม",
           "effort": 8,
           "technical": 8,
           "tactical": 8,
@@ -1843,7 +1843,7 @@
       "endTime": "19.30 น.",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Defending - First Defend\nConcept: 1) คนที่อยู่ใกล้บอลวิ่งเข้าหาบอลเพื่อ Delay | 2) สื่อสาร สั่งการ\nผู้เข้าร่วม: 8/10 คน",
+      "notes": "หัวข้อ: Defending - First Defend\nConcept: 1) คนที่อยู่ใกล้บอลวิ่งเข้าหาบอลเพื่อ Delay | 2) สื่อสาร สั่งการ\nผู้เข้าร่วม: 10/10 คน",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-08"
     },
     {

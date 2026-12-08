@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T14:04:06.221Z",
+  "lastUpdated": "2026-12-08T14:04:16.054Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -6510,7 +6510,7 @@
       "energyLevel": 4,
       "stressLevel": 2,
       "sorenessLevel": 3,
-      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
+      "sleepQuality": "ปกติ",
       "tags": [],
       "selfEvaluation": {
         "wellDone": [

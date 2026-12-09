@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-09T13:55:47.129Z",
+  "lastUpdated": "2026-12-09T13:56:17.594Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -5683,6 +5683,10 @@
         "canView": true,
         "canWrite": true
       },
+      "player-dev-journal": {
+        "canView": true,
+        "canWrite": true
+      },
       "character-evaluation": {
         "canView": true,
         "canWrite": true
@@ -5760,6 +5764,10 @@
         "canWrite": true
       },
       "user-management": {
+        "canView": true,
+        "canWrite": true
+      },
+      "tab-maintenance": {
         "canView": true,
         "canWrite": true
       }
@@ -5793,6 +5801,10 @@
         "canView": true,
         "canWrite": true
       },
+      "player-dev-journal": {
+        "canView": true,
+        "canWrite": true
+      },
       "character-evaluation": {
         "canView": true,
         "canWrite": true
@@ -5870,6 +5882,10 @@
         "canWrite": true
       },
       "user-management": {
+        "canView": false,
+        "canWrite": false
+      },
+      "tab-maintenance": {
         "canView": false,
         "canWrite": false
       }
@@ -5903,6 +5919,10 @@
         "canView": true,
         "canWrite": true
       },
+      "player-dev-journal": {
+        "canView": true,
+        "canWrite": false
+      },
       "character-evaluation": {
         "canView": true,
         "canWrite": false
@@ -5980,6 +6000,10 @@
         "canWrite": false
       },
       "user-management": {
+        "canView": false,
+        "canWrite": false
+      },
+      "tab-maintenance": {
         "canView": false,
         "canWrite": false
       }
@@ -6013,6 +6037,10 @@
         "canView": true,
         "canWrite": true
       },
+      "player-dev-journal": {
+        "canView": true,
+        "canWrite": false
+      },
       "character-evaluation": {
         "canView": true,
         "canWrite": true
@@ -6090,6 +6118,10 @@
         "canWrite": false
       },
       "user-management": {
+        "canView": false,
+        "canWrite": false
+      },
+      "tab-maintenance": {
         "canView": false,
         "canWrite": false
       }
@@ -8432,6 +8464,99 @@
       "createdAt": "2026-11-19T12:15:23.941Z"
     }
   ],
+  "coachChecklists": [
+    {
+      "id": "chk-2026-11-19-user-1790079626121-njth",
+      "date": "2026-11-19",
+      "coachId": "user-1790079626121-njth",
+      "coachName": "โค้ช (ทดสอบ)",
+      "sessionFocus": "Combinations Play",
+      "conesChecked": false,
+      "footballsChecked": false,
+      "bibsChecked": true,
+      "trainingPlanChecked": false,
+      "linkedTrainingPlanFileId": "drv-doc-01",
+      "linkedTrainingPlanFileName": "ระเบียบวินัยและข้อบังคับนักฟุตบอลเยาวชน SKA United (ฉบับสมบูรณ์).pdf",
+      "notes": "",
+      "updatedAt": "2026-11-18T18:55:33.763Z"
+    }
+  ],
+  "coachChecklistCategories": [
+    {
+      "id": "chk-cat-equipment",
+      "name": "อุปกรณ์ฝึกซ้อมภาคสนาม",
+      "emoji": "⚽",
+      "order": 1,
+      "createdAt": "2026-09-01T08:00:00.000Z",
+      "updatedAt": "2026-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "chk-cat-plans",
+      "name": "แผนการซ้อม & เอกสารระบบ",
+      "emoji": "📋",
+      "order": 2,
+      "createdAt": "2026-09-01T08:00:00.000Z",
+      "updatedAt": "2026-09-01T08:00:00.000Z"
+    }
+  ],
+  "coachChecklistItems": [],
+  "playerDevActivityCategories": [
+    {
+      "id": "pdev-cat-training",
+      "name": "ฝึกซ้อมภาคสนาม",
+      "emoji": "⚽",
+      "color": "emerald",
+      "order": 1,
+      "createdAt": "2026-09-01T08:00:00.000Z",
+      "updatedAt": "2026-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "pdev-cat-match",
+      "name": "แข่งขัน / อุ่นเครื่อง",
+      "emoji": "🏆",
+      "color": "amber",
+      "order": 2,
+      "createdAt": "2026-09-01T08:00:00.000Z",
+      "updatedAt": "2026-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "pdev-cat-fitness",
+      "name": "สมรรถภาพ & ฟื้นฟูร่างกาย",
+      "emoji": "💪",
+      "color": "teal",
+      "order": 3,
+      "createdAt": "2026-09-01T08:00:00.000Z",
+      "updatedAt": "2026-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "pdev-cat-video",
+      "name": "แท็กติก & วิเคราะห์วิดีโอ",
+      "emoji": "🎥",
+      "color": "blue",
+      "order": 4,
+      "createdAt": "2026-09-01T08:00:00.000Z",
+      "updatedAt": "2026-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "pdev-cat-mindset",
+      "name": "วินัย จิตวิทยา & พูดคุย",
+      "emoji": "🧠",
+      "color": "purple",
+      "order": 5,
+      "createdAt": "2026-09-01T08:00:00.000Z",
+      "updatedAt": "2026-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "pdev-cat-issue",
+      "name": "พบปัญหา / อาการบาดเจ็บที่ต้องติดตาม",
+      "emoji": "🩺",
+      "color": "rose",
+      "order": 6,
+      "createdAt": "2026-09-01T08:00:00.000Z",
+      "updatedAt": "2026-09-01T08:00:00.000Z"
+    }
+  ],
+  "playerDevJournalEntries": [],
   "weeklyScheduleHistory": [
     {
       "id": "week-2026-10-26",
@@ -8637,23 +8762,5 @@
       "lastUpdated": "2026-11-01T14:17:13.247Z",
       "archivedAt": "2026-11-01T16:19:30.180Z"
     }
-  ],
-  "coachChecklists": [
-    {
-      "id": "chk-2026-11-19-user-1790079626121-njth",
-      "date": "2026-11-19",
-      "coachId": "user-1790079626121-njth",
-      "coachName": "โค้ช (ทดสอบ)",
-      "sessionFocus": "Combinations Play",
-      "conesChecked": false,
-      "footballsChecked": false,
-      "bibsChecked": true,
-      "trainingPlanChecked": false,
-      "linkedTrainingPlanFileId": "drv-doc-01",
-      "linkedTrainingPlanFileName": "ระเบียบวินัยและข้อบังคับนักฟุตบอลเยาวชน SKA United (ฉบับสมบูรณ์).pdf",
-      "notes": "",
-      "updatedAt": "2026-11-18T18:55:33.763Z"
-    }
-  ],
-  "coachChecklistItems": []
+  ]
 }

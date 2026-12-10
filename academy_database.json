@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-10T10:11:22.636Z",
+  "lastUpdated": "2026-12-10T10:11:33.504Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -628,11 +628,11 @@
         },
         {
           "playerId": "p-1796207217895",
-          "attendance": "มาซ้อม",
-          "effort": 8,
-          "technical": 8,
-          "tactical": 8,
-          "discipline": 9,
+          "attendance": "ลาซ้อม",
+          "effort": 0,
+          "technical": 0,
+          "tactical": 0,
+          "discipline": 0,
           "coachNotes": ""
         },
         {
@@ -2074,7 +2074,7 @@
       "endTime": "19:00",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)\nConcept: 1) ความแม่นยำในพื้นฐาน First Touch และน้ำหนักการจ่ายบอล | 2) ความตื่นตัว เคลื่อนที่เร็ว และทำงานเป็นทีมร่วมกับเพื่อนต่างรุ่น | 3) วินัยการปฏิบัติตามกติกาและการสื่อสารเชิงบวกในสนาม\nผู้เข้าร่วม: 9/10 คน\nผู้ช่วยโค้ช: โค้ชกฤษณะ ธนะโสภณ",
+      "notes": "หัวข้อ: All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)\nConcept: 1) ความแม่นยำในพื้นฐาน First Touch และน้ำหนักการจ่ายบอล | 2) ความตื่นตัว เคลื่อนที่เร็ว และทำงานเป็นทีมร่วมกับเพื่อนต่างรุ่น | 3) วินัยการปฏิบัติตามกติกาและการสื่อสารเชิงบวกในสนาม\nผู้เข้าร่วม: 8/10 คน",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-10"
     },
     {

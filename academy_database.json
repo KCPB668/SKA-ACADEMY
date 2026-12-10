@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-10T10:00:31.380Z",
+  "lastUpdated": "2026-12-10T10:01:01.930Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -1267,6 +1267,108 @@
     }
   ],
   "monthlyFees": [
+    {
+      "id": "fee-202712-p-1796640496776-0944",
+      "playerId": "p-1796640496776",
+      "monthYear": "2027-12",
+      "month": "2027-12",
+      "amount": 1000,
+      "specialCondition": "อัตรามาตรฐาน",
+      "isCustomAmount": true,
+      "status": "รอชำระ",
+      "paymentMethod": "-",
+      "note": "เงื่อนไขพิเศษ: อัตรามาตรฐาน"
+    },
+    {
+      "id": "fee-202712-p-1796207217895-0944",
+      "playerId": "p-1796207217895",
+      "monthYear": "2027-12",
+      "month": "2027-12",
+      "amount": 1000,
+      "isCustomAmount": false,
+      "status": "รอชำระ",
+      "paymentMethod": "-"
+    },
+    {
+      "id": "fee-202712-p-1796207191046-0944",
+      "playerId": "p-1796207191046",
+      "monthYear": "2027-12",
+      "month": "2027-12",
+      "amount": 1000,
+      "isCustomAmount": false,
+      "status": "รอชำระ",
+      "paymentMethod": "-"
+    },
+    {
+      "id": "fee-202712-p-1796207153465-0944",
+      "playerId": "p-1796207153465",
+      "monthYear": "2027-12",
+      "month": "2027-12",
+      "amount": 1000,
+      "isCustomAmount": false,
+      "status": "รอชำระ",
+      "paymentMethod": "-"
+    },
+    {
+      "id": "fee-202712-p-1796207120183-0944",
+      "playerId": "p-1796207120183",
+      "monthYear": "2027-12",
+      "month": "2027-12",
+      "amount": 1000,
+      "isCustomAmount": false,
+      "status": "รอชำระ",
+      "paymentMethod": "-"
+    },
+    {
+      "id": "fee-202712-p-1795776281427-0944",
+      "playerId": "p-1795776281427",
+      "monthYear": "2027-12",
+      "month": "2027-12",
+      "amount": 1000,
+      "isCustomAmount": false,
+      "status": "รอชำระ",
+      "paymentMethod": "-"
+    },
+    {
+      "id": "fee-202712-p-1795687110515-0944",
+      "playerId": "p-1795687110515",
+      "monthYear": "2027-12",
+      "month": "2027-12",
+      "amount": 1000,
+      "isCustomAmount": false,
+      "status": "รอชำระ",
+      "paymentMethod": "-"
+    },
+    {
+      "id": "fee-202712-p-1792327778237-0944",
+      "playerId": "p-1792327778237",
+      "monthYear": "2027-12",
+      "month": "2027-12",
+      "amount": 1000,
+      "isCustomAmount": false,
+      "status": "รอชำระ",
+      "paymentMethod": "-"
+    },
+    {
+      "id": "fee-202712-p-1792327729656-0944",
+      "playerId": "p-1792327729656",
+      "monthYear": "2027-12",
+      "month": "2027-12",
+      "amount": 1000,
+      "isCustomAmount": false,
+      "status": "รอชำระ",
+      "paymentMethod": "-"
+    },
+    {
+      "id": "fee-202712-p-1794120413885-0944",
+      "playerId": "p-1794120413885",
+      "monthYear": "2027-12",
+      "month": "2027-12",
+      "amount": 1000,
+      "isCustomAmount": false,
+      "status": "รอชำระ",
+      "paymentMethod": "-"
+    },
     {
       "id": "fee-202612-p-1796207217895-5426",
       "playerId": "p-1796207217895",

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-09T14:20:25.325Z",
+  "lastUpdated": "2026-12-10T10:00:31.380Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -1267,15 +1267,6 @@
     }
   ],
   "monthlyFees": [
-    {
-      "id": "fee-1796640496780",
-      "playerId": "p-1796640496776",
-      "monthYear": "2026-09",
-      "month": "2026-09",
-      "amount": 1500,
-      "status": "รอชำระ",
-      "paymentMethod": "-"
-    },
     {
       "id": "fee-202612-p-1796207217895-5426",
       "playerId": "p-1796207217895",

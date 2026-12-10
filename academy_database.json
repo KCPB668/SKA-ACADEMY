@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-10T10:18:16.662Z",
+  "lastUpdated": "2026-12-10T10:18:27.761Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -634,7 +634,7 @@
           "technical": 0,
           "tactical": 0,
           "discipline": 0,
-          "coachNotes": "ไม่มีคนมาส่งแ"
+          "coachNotes": "ไม่มีคนมาส่งและทำกิจกรรม"
         },
         {
           "playerId": "p-1796207191046",
@@ -2075,7 +2075,7 @@
       "endTime": "19:00",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Defend - Delay\nConcept: 1) Set Body | 2) Right Distance | 3) บังคับทิศทาง\nผู้เข้าร่วม: 8/10 คน\nผู้ช่วยโค้ช: โค้ชกฤษณะ ธนะโสภณ",
+      "notes": "หัวข้อ: Defend - Delay\nConcept: 1) Set Body | 2) Right Distance | 3) บังคับทิศทาง\nผู้เข้าร่วม: 8/10 คน",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-10"
     },
     {

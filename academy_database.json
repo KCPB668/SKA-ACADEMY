@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-10T14:13:31.025Z",
+  "lastUpdated": "2026-12-10T14:57:34.812Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -6778,6 +6778,54 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
+    {
+      "id": "mood-1796914653035",
+      "playerId": "p-1796207120183",
+      "playerName": "จีโอ้",
+      "playerNickname": "จีโอ้",
+      "ageGroup": "U-14",
+      "jerseyNumber": 1,
+      "date": "2026-12-10",
+      "time": "21:54",
+      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
+      "score": 5,
+      "emoji": "🤩",
+      "moodLabel": "ยอดเยี่ยม / มั่นใจเต็มร้อย",
+      "notes": "ประเมินตัวเองหลังซ้อม: ยิงประตู",
+      "energyLevel": 5,
+      "stressLevel": 2,
+      "sorenessLevel": 4,
+      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
+      "tags": [
+        "⚽ ซ้อมสนุกมาก",
+        "🚀 มั่นใจในการเล่น",
+        "⭐ โค้ชชมเชย",
+        "🎯 ยิงประตู/ส่งบอลแม่น",
+        "😮‍💨 หายใจไม่ทัน/เหนื่อยเร็ว"
+      ],
+      "selfEvaluation": {
+        "wellDone": [
+          "ยิงประตู",
+          "แย่งบอล 1:1ได้ดีขึ้น",
+          "การเข้าบอล"
+        ],
+        "toImprove": [
+          "การหายใจ",
+          "วิ่งให้เยอะขึ้น",
+          ""
+        ],
+        "toDevelop": [
+          "การดีเลย์ทีมตรงข้าม",
+          "",
+          ""
+        ]
+      },
+      "recordedBy": "player",
+      "coachReview": {
+        "isReviewed": false,
+        "flaggedForAttention": false
+      }
+    },
     {
       "id": "mood-1796912008225",
       "playerId": "p-1795687110515",

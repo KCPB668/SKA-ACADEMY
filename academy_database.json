@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-10T10:06:01.479Z",
+  "lastUpdated": "2026-12-10T10:11:22.636Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -592,6 +592,123 @@
     }
   },
   "trainingLogs": [
+    {
+      "id": "tr-ทุกรุ่นอายุ-2026-12-10",
+      "date": "2026-12-10",
+      "time": "16:30 - 19:00",
+      "ageGroup": "ทุกรุ่นอายุ",
+      "theme": "All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)",
+      "concepts": [
+        "ความแม่นยำในพื้นฐาน First Touch และน้ำหนักการจ่ายบอล",
+        "ความตื่นตัว เคลื่อนที่เร็ว และทำงานเป็นทีมร่วมกับเพื่อนต่างรุ่น",
+        "วินัยการปฏิบัติตามกติกาและการสื่อสารเชิงบวกในสนาม"
+      ],
+      "drills": [
+        "Academy Mass Dynamic Warm-up & Agility Ladder (20 นาที)",
+        "Station Circuit: 1. SAQ Circuit / 2. Juggling & First Touch / 3. Passing Gate (45 นาที)",
+        "Mixed Age Groups 5v5 World Cup Fun Tournament (45 นาที)",
+        "Club Cool-down, Hydration & Team Talk (20 นาที)"
+      ],
+      "pitch": "สนามหญ้าจริง 1",
+      "weather": "เย็นสบาย",
+      "intensity": "High",
+      "headCoach": "โค้ชชัยวัฒน์ นาคพงษ์",
+      "assistantCoaches": [
+        "โค้ชกฤษณะ ธนะโสภณ"
+      ],
+      "playerScores": [
+        {
+          "playerId": "p-1796640496776",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        },
+        {
+          "playerId": "p-1796207217895",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        },
+        {
+          "playerId": "p-1796207191046",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        },
+        {
+          "playerId": "p-1796207153465",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        },
+        {
+          "playerId": "p-1796207120183",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        },
+        {
+          "playerId": "p-1795776281427",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        },
+        {
+          "playerId": "p-1795687110515",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        },
+        {
+          "playerId": "p-1792327778237",
+          "attendance": "ลาซ้อม",
+          "effort": 0,
+          "technical": 0,
+          "tactical": 0,
+          "discipline": 0,
+          "coachNotes": ""
+        },
+        {
+          "playerId": "p-1792327729656",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        },
+        {
+          "playerId": "p-1794120413885",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        }
+      ]
+    },
     {
       "id": "tr-U-12-2026-12-10",
       "date": "2026-12-10",
@@ -1932,6 +2049,34 @@
   ],
   "consultations": [],
   "calendarEvents": [
+    {
+      "id": "evt-tr-tr-ทุกรุ่นอายุ-2026-12-10",
+      "title": "ฝึกซ้อม ทุกรุ่นอายุ: All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)",
+      "eventType": "เซสชันการฝึกซ้อม",
+      "targetAgeGroups": [
+        "U-8",
+        "U-10",
+        "U-12",
+        "U-14",
+        "U-16",
+        "U-18"
+      ],
+      "ageGroups": [
+        "U-8",
+        "U-10",
+        "U-12",
+        "U-14",
+        "U-16",
+        "U-18"
+      ],
+      "startDate": "2026-12-10",
+      "startTime": "16:30",
+      "endTime": "19:00",
+      "locationPitch": "สนามหญ้าจริง 1",
+      "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
+      "notes": "หัวข้อ: All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)\nConcept: 1) ความแม่นยำในพื้นฐาน First Touch และน้ำหนักการจ่ายบอล | 2) ความตื่นตัว เคลื่อนที่เร็ว และทำงานเป็นทีมร่วมกับเพื่อนต่างรุ่น | 3) วินัยการปฏิบัติตามกติกาและการสื่อสารเชิงบวกในสนาม\nผู้เข้าร่วม: 9/10 คน\nผู้ช่วยโค้ช: โค้ชกฤษณะ ธนะโสภณ",
+      "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-10"
+    },
     {
       "id": "evt-tr-tr-U-12-2026-12-10",
       "title": "ฝึกซ้อม U-12: 1v1 Attacking & Defending with Quick Finishing under pressure (การดวล 1v1 ทั้งรุกและรับ พร้อมการจบสกอร์เร็ว)",

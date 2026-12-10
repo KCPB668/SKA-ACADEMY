@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-10T10:11:43.663Z",
+  "lastUpdated": "2026-12-10T10:11:54.097Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -598,7 +598,9 @@
       "time": "16:30 - 19:00",
       "ageGroup": "ทุกรุ่นอายุ",
       "theme": "All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)",
-      "concepts": [],
+      "concepts": [
+        "Set Body)"
+      ],
       "drills": [
         "Academy Mass Dynamic Warm-up & Agility Ladder (20 นาที)",
         "Station Circuit: 1. SAQ Circuit / 2. Juggling & First Touch / 3. Passing Gate (45 นาที)",
@@ -2070,7 +2072,7 @@
       "endTime": "19:00",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)\nผู้เข้าร่วม: 8/10 คน",
+      "notes": "หัวข้อ: All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)\nConcept: 1) Set Body)\nผู้เข้าร่วม: 8/10 คน",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-10"
     },
     {

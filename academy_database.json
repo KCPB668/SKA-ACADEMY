@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-13T09:28:23.867Z",
+  "lastUpdated": "2026-12-13T09:28:28.695Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -4315,7 +4315,7 @@
       {
         "dayKey": "thursday",
         "dayNameThai": "วันพฤหัสบดี",
-        "date": "2026-12-10",
+        "date": "2026-12-17",
         "isTrainingDay": true,
         "trainingTime": "17:30 - 19:00 น.",
         "pitch": "สนามฟุตบอล เทศบาลเมืองพนัสนิคม",
@@ -4390,7 +4390,7 @@
       }
     ],
     "registrations": [],
-    "lastUpdated": "2026-12-13T09:28:21.542Z"
+    "lastUpdated": "2026-12-13T09:28:26.801Z"
   },
   "userAccounts": [
     {

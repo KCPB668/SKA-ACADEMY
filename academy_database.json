@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-13T09:28:47.852Z",
+  "lastUpdated": "2026-12-13T09:30:46.438Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -4261,7 +4261,7 @@
         "isTrainingDay": true,
         "trainingTime": "17:30 - 19:00 น.",
         "pitch": "สนามฟุตบอล เทศบาลเมืองพนัสนิคม",
-        "sessionFocus": "Recovery - ฟื้นฟูร่างกาย / Defending - First Defend",
+        "sessionFocus": "Recovery - ฟื้นฟูร่างกาย / Defending - Cover",
         "ageGroupsAllowed": [
           "U-8",
           "U-10",
@@ -4390,7 +4390,7 @@
       }
     ],
     "registrations": [],
-    "lastUpdated": "2026-12-13T09:28:46.371Z"
+    "lastUpdated": "2026-12-13T09:30:44.943Z"
   },
   "userAccounts": [
     {

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-14T12:50:38.179Z",
+  "lastUpdated": "2026-12-14T12:50:51.887Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -8955,6 +8955,18 @@
     }
   ],
   "srpeEntries": [
+    {
+      "id": "srpe-1797252650826",
+      "playerId": "p-1796207217895",
+      "date": "2026-12-14",
+      "trainingSessionTitle": "Defend - Cover",
+      "sessionDurationMinutes": 90,
+      "rpeScore": 10,
+      "trainingLoad": 900,
+      "effortLevelLabel": "ขีดสุด / แทบขาดใจ (Maximal Exertion)",
+      "feedbackComments": "วิ่งเลยเหนื่อย",
+      "createdAt": "2026-12-14T12:50:50.826Z"
+    },
     {
       "id": "srpe-1797252637262",
       "playerId": "p-1796207153465",

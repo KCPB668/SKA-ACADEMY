@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-14T13:37:15.260Z",
+  "lastUpdated": "2026-12-14T14:28:58.534Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -6933,6 +6933,50 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
+    {
+      "id": "mood-1797258537209",
+      "playerId": "p-1796207153465",
+      "playerName": "อชิ",
+      "playerNickname": "อชิ",
+      "ageGroup": "U-14",
+      "jerseyNumber": 2,
+      "date": "2026-12-14",
+      "time": "21:25",
+      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
+      "score": 4,
+      "emoji": "😊",
+      "moodLabel": "รู้สึกดี / กระตือรือร้น",
+      "notes": "ประเมินตัวเองหลังซ้อม: การเข้าไปยืนหน้าบอล",
+      "energyLevel": 2,
+      "stressLevel": 1,
+      "sorenessLevel": 4,
+      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
+      "tags": [
+        "🚀 มั่นใจในการเล่น"
+      ],
+      "selfEvaluation": {
+        "wellDone": [
+          "การเข้าไปยืนหน้าบอล",
+          "การเข้าไปซับพอทได้เร็ว",
+          "การแย่งสกัดบอล"
+        ],
+        "toImprove": [
+          "การเล่นเกมรุกร่วมกับเพื่อน",
+          "การยืนระยะระหว่างคนที่หน้าบอล",
+          "-"
+        ],
+        "toDevelop": [
+          "การยืนระยะกับเพื่อนที่ยืนหน้าบอล",
+          "การเล่นเกมรุก",
+          "การยืนหน้าบอลให้ไว"
+        ]
+      },
+      "recordedBy": "player",
+      "coachReview": {
+        "isReviewed": false,
+        "flaggedForAttention": false
+      }
+    },
     {
       "id": "mood-1797255434012",
       "playerId": "p-1795687110515",

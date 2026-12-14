@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-14T09:45:47.751Z",
+  "lastUpdated": "2026-12-14T09:45:53.117Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -604,8 +604,6 @@
         "วินัยการปฏิบัติตามกติกาและการสื่อสารเชิงบวกในสนาม"
       ],
       "drills": [
-        "Academy Mass Dynamic Warm-up & Agility Ladder (20 นาที)",
-        "Station Circuit: 1. SAQ Circuit / 2. Juggling & First Touch / 3. Passing Gate (45 นาที)",
         "Mixed Age Groups 5v5 World Cup Fun Tournament (45 นาที)",
         "Club Cool-down, Hydration & Team Talk (20 นาที)"
       ],
@@ -2204,7 +2202,7 @@
       "endTime": "19:00",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)\nConcept: 1) ความแม่นยำในพื้นฐาน First Touch และน้ำหนักการจ่ายบอล | 2) ความตื่นตัว เคลื่อนที่เร็ว และทำงานเป็นทีมร่วมกับเพื่อนต่างรุ่น | 3) วินัยการปฏิบัติตามกติกาและการสื่อสารเชิงบวกในสนาม\nผู้เข้าร่วม: 8/10 คน",
+      "notes": "หัวข้อ: All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)\nConcept: 1) ความแม่นยำในพื้นฐาน First Touch และน้ำหนักการจ่ายบอล | 2) ความตื่นตัว เคลื่อนที่เร็ว และทำงานเป็นทีมร่วมกับเพื่อนต่างรุ่น | 3) วินัยการปฏิบัติตามกติกาและการสื่อสารเชิงบวกในสนาม\nผู้เข้าร่วม: 8/10 คน\nผู้ช่วยโค้ช: โค้ชกฤษณะ ธนะโสภณ",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-14"
     },
     {

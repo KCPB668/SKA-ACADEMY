@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-15T13:56:01.961Z",
+  "lastUpdated": "2026-12-15T14:01:12.277Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -7079,6 +7079,54 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
+    {
+      "id": "mood-1797343268953",
+      "playerId": "p-1795776281427",
+      "playerName": "พีช",
+      "playerNickname": "พีช",
+      "ageGroup": "U-10",
+      "jerseyNumber": 22,
+      "date": "2026-12-15",
+      "time": "20:53",
+      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
+      "score": 3,
+      "emoji": "😐",
+      "moodLabel": "ปานกลาง / ทรงตัว",
+      "notes": "วันนี้ซ้อมสนุกมากแต่ที่ ต้นขารู้สึกปวดนิดนึง",
+      "energyLevel": 5,
+      "stressLevel": 3,
+      "sorenessLevel": 3,
+      "sleepQuality": "ปกติ",
+      "tags": [
+        "🦵 ล้ากล้ามเนื้อขา",
+        "🤝 เข้าขากับเพื่อนร่วมทีม",
+        "💪 ร่างกายฟิตเต็มที่",
+        "⚽ ซ้อมสนุกมาก"
+      ],
+      "selfEvaluation": {
+        "wellDone": [
+          "การส่งบอล",
+          "การวอร์ม",
+          "และการสกัดบอล"
+        ],
+        "toImprove": [
+          "ความอดทน",
+          "การเติมเกม",
+          "หาช่องในให้เพื่อนส่ง"
+        ],
+        "toDevelop": [
+          "ความอดทน",
+          "การเติมเกม",
+          "หาช่องให้เพื่อนส่ง"
+        ],
+        "messageToCoach": "ฝันดีนะครับ"
+      },
+      "recordedBy": "player",
+      "coachReview": {
+        "isReviewed": false,
+        "flaggedForAttention": false
+      }
+    },
     {
       "id": "mood-1797342913525",
       "playerId": "p-1796207217895",

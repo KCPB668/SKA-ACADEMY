@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-15T13:33:12.143Z",
+  "lastUpdated": "2026-12-15T13:55:17.659Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -7079,6 +7079,52 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
+    {
+      "id": "mood-1797342913525",
+      "playerId": "p-1796207217895",
+      "playerName": "พี",
+      "playerNickname": "พี",
+      "ageGroup": "U-14",
+      "jerseyNumber": 6,
+      "date": "2026-12-15",
+      "time": "20:50",
+      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
+      "score": 4,
+      "emoji": "😊",
+      "moodLabel": "รู้สึกดี / กระตือรือร้น",
+      "notes": "ประเมินตัวเองหลังซ้อม: เข้าไปซ้อนเพื่อน",
+      "energyLevel": 5,
+      "stressLevel": 2,
+      "sorenessLevel": 5,
+      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
+      "tags": [
+        "🦵 ล้ากล้ามเนื้อขา",
+        "😮‍💨 หายใจไม่ทัน/เหนื่อยเร็ว",
+        "⚽ ซ้อมสนุกมาก"
+      ],
+      "selfEvaluation": {
+        "wellDone": [
+          "เข้าไปซ้อนเพื่อน",
+          "ดักทางบอล",
+          "สื่อสาร"
+        ],
+        "toImprove": [
+          "เข้าไปซ้อนเพื่อน",
+          "ดักทางบอล",
+          "สื่อสาร"
+        ],
+        "toDevelop": [
+          "ซ้อนเพื่อน",
+          "ดักทางบอล",
+          "สื่อสาร"
+        ]
+      },
+      "recordedBy": "player",
+      "coachReview": {
+        "isReviewed": false,
+        "flaggedForAttention": false
+      }
+    },
     {
       "id": "mood-1797259452983",
       "playerId": "p-1796207217895",

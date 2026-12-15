@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-15T10:05:57.572Z",
+  "lastUpdated": "2026-12-15T10:07:32.016Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -600,7 +600,8 @@
       "theme": "Defending - Cover",
       "concepts": [
         "Switch Roles (Press & Cover)",
-        "การสื่อสาร"
+        "การสื่อสาร",
+        "Compactness"
       ],
       "drills": [
         "ยืด วอร์มอัพ",
@@ -2321,7 +2322,7 @@
       "endTime": "19.30 น.",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Defending - Cover\nConcept: 1) Switch Roles (Press & Cover) | 2) การสื่อสาร\nผู้เข้าร่วม: 9/10 คน",
+      "notes": "หัวข้อ: Defending - Cover\nConcept: 1) Switch Roles (Press & Cover) | 2) การสื่อสาร | 3) Compactness\nผู้เข้าร่วม: 9/10 คน",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-15"
     },
     {

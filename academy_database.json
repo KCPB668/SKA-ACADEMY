@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-15T09:59:37.559Z",
+  "lastUpdated": "2026-12-15T10:03:47.474Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -602,7 +602,9 @@
         "Switch Roles (Press & Cover)",
         "การสื่อสาร"
       ],
-      "drills": [],
+      "drills": [
+        "ยืด วอร์มอัพ"
+      ],
       "pitch": "สนามหญ้าจริง 1",
       "weather": "เย็นสบาย",
       "intensity": "High",

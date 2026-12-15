@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-15T14:01:12.277Z",
+  "lastUpdated": "2026-12-15T14:04:43.915Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -7079,6 +7079,48 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
+    {
+      "id": "mood-1797343482165",
+      "playerId": "p-1796640496776",
+      "playerName": "ไตตั้น",
+      "playerNickname": "ไตตั้น",
+      "ageGroup": "U-14",
+      "jerseyNumber": 28,
+      "date": "2026-12-15",
+      "time": "21:01",
+      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
+      "score": 4,
+      "emoji": "😊",
+      "moodLabel": "รู้สึกดี / กระตือรือร้น",
+      "notes": "ประเมินตัวเองหลังซ้อม: การส่งบอล",
+      "energyLevel": 4,
+      "stressLevel": 2,
+      "sorenessLevel": 3,
+      "sleepQuality": "ปกติ",
+      "tags": [],
+      "selfEvaluation": {
+        "wellDone": [
+          "การส่งบอล",
+          "การสร้างเกมรุก",
+          "ความตั้งใจ"
+        ],
+        "toImprove": [
+          "การวิ่งตามบอล",
+          "การซ้อนเพื่อนร่วมทีมให้ไว",
+          "การตัดบอล"
+        ],
+        "toDevelop": [
+          "วินัย",
+          "ความขยัน",
+          "การใช้เสียง"
+        ]
+      },
+      "recordedBy": "player",
+      "coachReview": {
+        "isReviewed": false,
+        "flaggedForAttention": false
+      }
+    },
     {
       "id": "mood-1797343268953",
       "playerId": "p-1795776281427",

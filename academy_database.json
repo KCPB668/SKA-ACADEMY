@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-15T09:56:03.307Z",
+  "lastUpdated": "2026-12-15T09:56:07.983Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -597,7 +597,7 @@
       "date": "2026-12-15",
       "time": "16:30 - 19:00",
       "ageGroup": "ทุกรุ่นอายุ",
-      "theme": "Defe",
+      "theme": "Defending - Cover",
       "concepts": [],
       "drills": [],
       "pitch": "สนามหญ้าจริง 1",
@@ -2291,7 +2291,7 @@
   "calendarEvents": [
     {
       "id": "evt-tr-tr-ทุกรุ่นอายุ-2026-12-15",
-      "title": "ฝึกซ้อม ทุกรุ่นอายุ: Defe",
+      "title": "ฝึกซ้อม ทุกรุ่นอายุ: Defending - Cover",
       "eventType": "เซสชันการฝึกซ้อม",
       "targetAgeGroups": [
         "U-8",
@@ -2314,7 +2314,7 @@
       "endTime": "19:00",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Defe\nผู้เข้าร่วม: 9/10 คน",
+      "notes": "หัวข้อ: Defending - Cover\nผู้เข้าร่วม: 9/10 คน",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-15"
     },
     {

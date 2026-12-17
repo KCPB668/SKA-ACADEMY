@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-17T14:00:58.797Z",
+  "lastUpdated": "2026-12-17T14:01:07.447Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -7227,31 +7227,6 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
-    {
-      "id": "mood-1797516056834",
-      "playerId": "p-1796207153465",
-      "playerName": "อชิ",
-      "playerNickname": "อชิ",
-      "ageGroup": "U-14",
-      "jerseyNumber": 2,
-      "date": "2026-12-17",
-      "time": "20:55",
-      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
-      "score": 5,
-      "emoji": "🤩",
-      "moodLabel": "ยอดเยี่ยม / มั่นใจเต็มร้อย",
-      "notes": "",
-      "energyLevel": 5,
-      "stressLevel": 1,
-      "sorenessLevel": 2,
-      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
-      "tags": [],
-      "recordedBy": "player",
-      "coachReview": {
-        "isReviewed": false,
-        "flaggedForAttention": false
-      }
-    },
     {
       "id": "mood-1797516052923",
       "playerId": "p-1796207153465",

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-17T12:50:24.101Z",
+  "lastUpdated": "2026-12-17T12:50:28.573Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -624,7 +624,7 @@
           "playerId": "p-1796640496776",
           "attendance": "มาซ้อม",
           "effort": 10,
-          "technical": 8,
+          "technical": 5,
           "tactical": 8,
           "discipline": 9,
           "coachNotes": ""

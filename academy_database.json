@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-20T13:12:11.812Z",
+  "lastUpdated": "2026-12-20T13:14:21.273Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -4842,8 +4842,25 @@
         "coachInCharge": "โค้ชทีมงาน SKA FC"
       }
     ],
-    "registrations": [],
-    "lastUpdated": "2026-12-20T13:12:11.812Z"
+    "registrations": [
+      {
+        "id": "reg-1797772460816",
+        "playerId": "p-1796640496776",
+        "playerName": "ไตตั้น",
+        "playerNickname": "ไตตั้น",
+        "jerseyNumber": 28,
+        "ageGroup": "U-14",
+        "daysAttending": [
+          "tuesday",
+          "thursday",
+          "friday"
+        ],
+        "registeredAt": "2026-12-20T13:14:20.816Z",
+        "reasonOrNote": "ติวข้อสอบเตรียมสอบครับ",
+        "transportType": "ผู้ปกครองมาส่ง"
+      }
+    ],
+    "lastUpdated": "2026-12-20T13:14:21.273Z"
   },
   "userAccounts": [
     {

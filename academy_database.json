@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-20T13:11:52.683Z",
+  "lastUpdated": "2026-12-20T13:11:58.449Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -4844,23 +4844,6 @@
     ],
     "registrations": [
       {
-        "id": "reg-1797164651996",
-        "playerId": "p-1796207217895",
-        "playerName": "พี",
-        "playerNickname": "พี",
-        "jerseyNumber": 6,
-        "ageGroup": "U-14",
-        "daysAttending": [
-          "monday",
-          "tuesday",
-          "wednesday",
-          "thursday",
-          "friday"
-        ],
-        "registeredAt": "2026-12-13T12:24:23.322Z",
-        "transportType": "ผู้ปกครองมาส่ง"
-      },
-      {
         "id": "reg-1797158317401",
         "playerId": "p-1792327778237",
         "playerName": "ดรูฟ จูปิเตอร์",
@@ -4873,7 +4856,7 @@
         "transportType": "รถรับส่งสโมสร"
       }
     ],
-    "lastUpdated": "2026-12-20T13:11:52.683Z"
+    "lastUpdated": "2026-12-20T13:11:58.449Z"
   },
   "userAccounts": [
     {

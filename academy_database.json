@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-22T10:15:00.466Z",
+  "lastUpdated": "2026-12-22T10:15:09.710Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -599,7 +599,8 @@
       "ageGroup": "ทุกรุ่นอายุ",
       "theme": "All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)",
       "concepts": [
-        "Scan Before Receiving"
+        "Scan Before Receiving",
+        "Open Body Shape"
       ],
       "drills": [],
       "pitch": "สนามหญ้าจริง 1",
@@ -2554,7 +2555,7 @@
       "endTime": "19:00",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)\nConcept: 1) Scan Before Receiving\nผู้เข้าร่วม: 9/10 คน",
+      "notes": "หัวข้อ: All-Academy Physical Testing, Technical Circuit & Club Unity (การประเมินสมรรถภาพทางกาย ทักษะรวม และสปิริตสโมสร)\nConcept: 1) Scan Before Receiving | 2) Open Body Shape\nผู้เข้าร่วม: 9/10 คน",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-22"
     },
     {

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-22T12:58:58.340Z",
+  "lastUpdated": "2026-12-22T12:59:41.799Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -7329,6 +7329,31 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
+    {
+      "id": "mood-1797944334906",
+      "playerId": "p-1795776281427",
+      "playerName": "พีช",
+      "playerNickname": "พีช",
+      "ageGroup": "U-10",
+      "jerseyNumber": 22,
+      "date": "2026-12-22",
+      "time": "19:54",
+      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
+      "score": 3,
+      "emoji": "😐",
+      "moodLabel": "ปานกลาง / ทรงตัว",
+      "notes": "",
+      "energyLevel": 3,
+      "stressLevel": 2,
+      "sorenessLevel": 3,
+      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
+      "tags": [],
+      "recordedBy": "player",
+      "coachReview": {
+        "isReviewed": false,
+        "flaggedForAttention": false
+      }
+    },
     {
       "id": "mood-1797944324655",
       "playerId": "p-1795776281427",

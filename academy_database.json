@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-22T12:34:48.088Z",
+  "lastUpdated": "2026-12-22T12:58:58.340Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -7329,6 +7329,58 @@
   "tabSuspensionReasons": {},
   "tabStatusOverrides": {},
   "playerDailyMoodLogs": [
+    {
+      "id": "mood-1797944324655",
+      "playerId": "p-1795776281427",
+      "playerName": "พีช",
+      "playerNickname": "พีช",
+      "ageGroup": "U-10",
+      "jerseyNumber": 22,
+      "date": "2026-12-22",
+      "time": "19:54",
+      "trainingTheme": "แบบฝึกซ้อมประจำวัน (Tactical & Physical)",
+      "score": 3,
+      "emoji": "😐",
+      "moodLabel": "ปานกลาง / ทรงตัว",
+      "notes": "วันนี้มั่นใจในการซ้อมแต่มีการบาดเจ็บที่เท้านิดนึง",
+      "energyLevel": 3,
+      "stressLevel": 2,
+      "sorenessLevel": 3,
+      "sleepQuality": "สดชื่น/หลับเต็มอิ่ม",
+      "tags": [
+        "🚀 มั่นใจในการเล่น",
+        "💪 ร่างกายฟิตเต็มที่",
+        "⭐ โค้ชชมเชย",
+        "⚽ ซ้อมสนุกมาก",
+        "🎯 ยิงประตู/ส่งบอลแม่น",
+        "😮‍💨 หายใจไม่ทัน/เหนื่อยเร็ว",
+        "🦵 ล้ากล้ามเนื้อขา",
+        "🤝 เข้าขากับเพื่อนร่วมทีม"
+      ],
+      "selfEvaluation": {
+        "wellDone": [
+          "การส่งบอล",
+          "การเตะบอลแล้วเล่นต่อ",
+          "การหาช่อง"
+        ],
+        "toImprove": [
+          "พลังงาน",
+          "การส่งบอลแบบลูกชิ่ง",
+          "การเลี้ยงบอล"
+        ],
+        "toDevelop": [
+          "พลังงาน",
+          "การส่งบอลแบบลูกชิ่ง",
+          "การเลี้ยง"
+        ],
+        "messageToCoach": "ฝันดีนะครับ"
+      },
+      "recordedBy": "player",
+      "coachReview": {
+        "isReviewed": false,
+        "flaggedForAttention": false
+      }
+    },
     {
       "id": "mood-1797516700748",
       "playerId": "p-1796640496776",

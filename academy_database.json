@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-22T12:34:22.649Z",
+  "lastUpdated": "2026-12-22T12:34:48.088Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -10238,6 +10238,18 @@
     }
   ],
   "srpeEntries": [
+    {
+      "id": "srpe-1797942886921",
+      "playerId": "p-1795687110515",
+      "date": "2026-12-22",
+      "trainingSessionTitle": "Receiving the ball",
+      "sessionDurationMinutes": 90,
+      "rpeScore": 5,
+      "trainingLoad": 450,
+      "effortLevelLabel": "ปานกลาง (Moderate)",
+      "feedbackComments": "ไม่คีอยเหนื่อยมาก ทำได้ดีอยู่แล้ว",
+      "createdAt": "2026-12-22T12:34:46.921Z"
+    },
     {
       "id": "srpe-1797942861107",
       "playerId": "p-1795776281427",

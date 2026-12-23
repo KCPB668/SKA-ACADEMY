@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-23T10:14:43.736Z",
+  "lastUpdated": "2026-12-23T10:14:57.703Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -592,6 +592,37 @@
     }
   },
   "trainingLogs": [
+    {
+      "id": "tr-U-12-2026-12-23",
+      "date": "2026-12-23",
+      "time": "16:30 - 18:30",
+      "ageGroup": "U-12",
+      "theme": "1v1 Attacking & Defending with Quick Finishing under pressure (การดวล 1v1 ทั้งรุกและรับ พร้อมการจบสกอร์เร็ว)",
+      "concepts": [
+        "เร่งจังหวะโจมตีเข้าพื้นที่ว่างและใช้ Body Feint หลอกคู่ต่อสู้",
+        "อ่านจังหวะและลดช่องว่างอย่างรวดเร็วเมื่อดวลเกมรับ 1v1",
+        "ตัดสินใจจบสกอร์เร็วและแม่นยำทันทีที่เปิดมุมยิงได้"
+      ],
+      "drills": [],
+      "pitch": "สนามหญ้าจริง 1",
+      "weather": "ร่มครึ้ม",
+      "intensity": "High",
+      "headCoach": "โค้ชชัยวัฒน์ นาคพงษ์",
+      "assistantCoaches": [
+        "โค้ชภานุพงศ์ ทิพย์มงคล"
+      ],
+      "playerScores": [
+        {
+          "playerId": "p-1795687110515",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        }
+      ]
+    },
     {
       "id": "tr-ทุกรุ่นอายุ-2026-12-22",
       "date": "2026-12-22",
@@ -2536,6 +2567,24 @@
   ],
   "consultations": [],
   "calendarEvents": [
+    {
+      "id": "evt-tr-tr-U-12-2026-12-23",
+      "title": "ฝึกซ้อม U-12: 1v1 Attacking & Defending with Quick Finishing under pressure (การดวล 1v1 ทั้งรุกและรับ พร้อมการจบสกอร์เร็ว)",
+      "eventType": "เซสชันการฝึกซ้อม",
+      "targetAgeGroups": [
+        "U-12"
+      ],
+      "ageGroups": [
+        "U-12"
+      ],
+      "startDate": "2026-12-23",
+      "startTime": "16:30",
+      "endTime": "18:30",
+      "locationPitch": "สนามหญ้าจริง 1",
+      "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
+      "notes": "หัวข้อ: 1v1 Attacking & Defending with Quick Finishing under pressure (การดวล 1v1 ทั้งรุกและรับ พร้อมการจบสกอร์เร็ว)\nConcept: 1) เร่งจังหวะโจมตีเข้าพื้นที่ว่างและใช้ Body Feint หลอกคู่ต่อสู้ | 2) อ่านจังหวะและลดช่องว่างอย่างรวดเร็วเมื่อดวลเกมรับ 1v1 | 3) ตัดสินใจจบสกอร์เร็วและแม่นยำทันทีที่เปิดมุมยิงได้\nผู้เข้าร่วม: 1/1 คน\nผู้ช่วยโค้ช: โค้ชภานุพงศ์ ทิพย์มงคล",
+      "linkedTrainingLogId": "tr-U-12-2026-12-23"
+    },
     {
       "id": "evt-tr-tr-ทุกรุ่นอายุ-2026-12-22",
       "title": "ฝึกซ้อม ทุกรุ่นอายุ: Receiving the Bal",

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-23T10:23:32.183Z",
+  "lastUpdated": "2026-12-23T10:23:36.132Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -605,7 +605,8 @@
         "Scan"
       ],
       "drills": [
-        "วอร์มอัพ"
+        "วอร์มอัพ",
+        "เทคนิค รับ-ส่งแนวดิ่ง"
       ],
       "pitch": "สนามหญ้าจริง 1",
       "weather": "เย็นสบาย",
@@ -2707,7 +2708,7 @@
       "endTime": "19.30 น.",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Receiving the Ball\nConcept: 1) จุดสัมผัสบอล | 2) จัดระเบียบร่างกาย | 3) Directional First Touch | 4) Scan\nผู้เข้าร่วม: 8/10 คน\nผู้ช่วยโค้ช: โค้ชกฤษณะ ธนะโสภณ",
+      "notes": "หัวข้อ: Receiving the Ball\nConcept: 1) จุดสัมผัสบอล | 2) จัดระเบียบร่างกาย | 3) Directional First Touch | 4) Scan\nผู้เข้าร่วม: 8/10 คน",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-23"
     },
     {

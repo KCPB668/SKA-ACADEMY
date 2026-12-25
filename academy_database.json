@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-25T10:35:14.275Z",
+  "lastUpdated": "2026-12-25T12:52:24.405Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -10908,6 +10908,17 @@
     }
   ],
   "srpeEntries": [
+    {
+      "id": "srpe-1798203143457",
+      "playerId": "p-1792327729656",
+      "date": "2026-12-25",
+      "trainingSessionTitle": "Fitness football",
+      "sessionDurationMinutes": 90,
+      "rpeScore": 4,
+      "trainingLoad": 360,
+      "effortLevelLabel": "ค่อนข้างเบา (Somewhat Hard)",
+      "createdAt": "2026-12-25T12:52:23.457Z"
+    },
     {
       "id": "srpe-1797942886921",
       "playerId": "p-1795687110515",

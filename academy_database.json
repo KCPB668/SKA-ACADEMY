@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-23T18:54:16.078Z",
+  "lastUpdated": "2026-12-25T10:32:08.755Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -613,6 +613,43 @@
     }
   },
   "trainingLogs": [
+    {
+      "id": "tr-U-12-2026-12-25",
+      "date": "2026-12-25",
+      "time": "16:30 - 18:30",
+      "ageGroup": "U-12",
+      "theme": "receiving ball",
+      "concepts": [
+        "เร่งจังหวะโจมตีเข้าพื้นที่ว่างและใช้ Body Feint หลอกคู่ต่อสู้",
+        "อ่านจังหวะและลดช่องว่างอย่างรวดเร็วเมื่อดวลเกมรับ 1v1",
+        "ตัดสินใจจบสกอร์เร็วและแม่นยำทันทีที่เปิดมุมยิงได้"
+      ],
+      "drills": [
+        "Warm-up & SAQ: บันไดลิง สปีดระยะสั้น และปฏิกิริยาตอบสนอง (15 นาที)",
+        "Technical 1v1 Corridor: จังหวะกระชากหนีและการบล็อกมุมยิง (20 นาที)",
+        "Overload 3v2 Wave Attack with Finishing (25 นาที)",
+        "Small Sided Game: 7v7 2-Touch Conditioned Match (30 นาที)",
+        "Cool Down & Core Stability (10 นาที)"
+      ],
+      "pitch": "สนามหญ้าจริง 1",
+      "weather": "ร่มครึ้ม",
+      "intensity": "High",
+      "headCoach": "โค้ชชัยวัฒน์ นาคพงษ์",
+      "assistantCoaches": [
+        "โค้ชภานุพงศ์ ทิพย์มงคล"
+      ],
+      "playerScores": [
+        {
+          "playerId": "p-1795687110515",
+          "attendance": "มาซ้อม",
+          "effort": 8,
+          "technical": 8,
+          "tactical": 8,
+          "discipline": 9,
+          "coachNotes": ""
+        }
+      ]
+    },
     {
       "id": "tr-ทุกรุ่นอายุ-2026-12-23",
       "date": "2026-12-23",
@@ -2710,6 +2747,24 @@
   ],
   "consultations": [],
   "calendarEvents": [
+    {
+      "id": "evt-tr-tr-U-12-2026-12-25",
+      "title": "ฝึกซ้อม U-12: receiving ball",
+      "eventType": "เซสชันการฝึกซ้อม",
+      "targetAgeGroups": [
+        "U-12"
+      ],
+      "ageGroups": [
+        "U-12"
+      ],
+      "startDate": "2026-12-25",
+      "startTime": "16:30",
+      "endTime": "18:30",
+      "locationPitch": "สนามหญ้าจริง 1",
+      "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
+      "notes": "หัวข้อ: receiving ball\nConcept: 1) เร่งจังหวะโจมตีเข้าพื้นที่ว่างและใช้ Body Feint หลอกคู่ต่อสู้ | 2) อ่านจังหวะและลดช่องว่างอย่างรวดเร็วเมื่อดวลเกมรับ 1v1 | 3) ตัดสินใจจบสกอร์เร็วและแม่นยำทันทีที่เปิดมุมยิงได้\nผู้เข้าร่วม: 1/1 คน\nผู้ช่วยโค้ช: โค้ชภานุพงศ์ ทิพย์มงคล",
+      "linkedTrainingLogId": "tr-U-12-2026-12-25"
+    },
     {
       "id": "evt-tr-tr-ทุกรุ่นอายุ-2026-12-23",
       "title": "ฝึกซ้อม ทุกรุ่นอายุ: Receiving the Ball",

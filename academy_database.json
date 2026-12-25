@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-25T10:33:35.360Z",
+  "lastUpdated": "2026-12-25T10:33:40.133Z",
   "clubName": "SKA PHANAT NIKHOM UNITED FC. (ACADEMY)",
   "players": [
     {
@@ -616,7 +616,7 @@
     {
       "id": "tr-ทุกรุ่นอายุ-2026-12-25",
       "date": "2026-12-25",
-      "time": "18.00-",
+      "time": "18.00-19.30",
       "ageGroup": "ทุกรุ่นอายุ",
       "theme": "Receiving ball",
       "concepts": [],
@@ -2864,10 +2864,10 @@
       ],
       "startDate": "2026-12-25",
       "startTime": "18.00",
-      "endTime": "18:30",
+      "endTime": "19.30",
       "locationPitch": "สนามหญ้าจริง 1",
       "coachInCharge": "โค้ชชัยวัฒน์ นาคพงษ์",
-      "notes": "หัวข้อ: Receiving ball\nผู้เข้าร่วม: 6/9 คน\nผู้ช่วยโค้ช: โค้ชกฤษณะ ธนะโสภณ",
+      "notes": "หัวข้อ: Receiving ball\nผู้เข้าร่วม: 6/9 คน",
       "linkedTrainingLogId": "tr-ทุกรุ่นอายุ-2026-12-25"
     },
     {
